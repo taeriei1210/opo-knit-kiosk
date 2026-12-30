@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>크롬북 시험</title>
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<style>body { overflow: auto; } main { max-width: 760px; margin: 0 auto; padding: 32px 20px 80px; } main h2 { margin-top: 36px; }</style>
+</head>
+<body>
+<main>
+<h1>크롬북 시험</h1>
+<p class="sub">발표회에서 쓸 학교 크롬북으로 열어 주세요. 여기서 시험한 내용은 가게의 상품이나 판매 기록에 들어가지 않아요.</p>
+
+<h2>1. 주소가 열리는지</h2>
+<p>이 글이 보이면 통과예요. 학교에서 막지 않은 주소예요.</p>
+
+<h2>2. 로그아웃해도 기록이 남는지</h2>
+<p id="kept">확인하는 중이에요</p>
+<p class="sub">크롬북에서 로그아웃했다가 다시 로그인하고, 이 페이지를 다시 열어 보세요. 처음 연 시각이 그대로면 통과예요.</p>
+
+<h2>3. 인터넷 없이 열리는지</h2>
+<p id="offline">준비하는 중이에요</p>
+<p class="sub">준비가 끝나면 와이파이를 끄고 이 페이지를 새로고침해 보세요. 그대로 열리면 통과예요.</p>
+
+<h2>4. 자동 누끼가 쓸 만한지</h2>
+<div class="actions"><button class="btn main" id="file" type="button">사진 고르기</button><button class="btn" id="camera" type="button">카메라로 찍기</button></div>
+<p id="time" role="status"></p>
+<div class="choices" id="result"></div>
+
+<p class="check"><a href="./">가게 화면 열기</a></p>
+</main>
+<div id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="test.js"></script>
+</body>
+</html>
